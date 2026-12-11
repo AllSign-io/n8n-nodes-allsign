@@ -2,6 +2,12 @@
 
 All notable changes to `n8n-nodes-allsign` will be documented in this file.
 
+## [0.9.1] — 2026-12-10
+
+### ✨ Changed
+
+- **New AllSign logo.** The node and credential icons now use the current AllSign mark: two white squares on a black tile. Nothing else changes.
+
 ## [0.9.0] — 2026-11-25
 
 Changes requested by n8n's review for verification.
